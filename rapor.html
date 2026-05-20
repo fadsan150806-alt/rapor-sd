@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rapor Siswa - SD Negri 2 Kawa</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary no-print">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏫 SD Negri 2 Kawa</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">🏠 Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="rapor.html">📋 Rapor</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">🚪 Keluar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+
+        <!-- Tombol Aksi (tidak dicetak) -->
+        <div class="d-flex gap-2 mb-4 no-print">
+            <a href="index.html" class="btn btn-outline-secondary">← Kembali</a>
+            <button class="btn btn-primary" onclick="window.print()">🖨️ Cetak Rapor</button>
+            <button class="btn btn-success">📥 Unduh PDF</button>
+        </div>
+
+        <!-- ===== HEADER RAPOR ===== -->
+        <div class="card mb-4 border-0 shadow-sm">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <!-- Logo Sekolah -->
+                    <div class="col-md-2 text-center">
+                        <div style="font-size:70px">🏫</div>
+                    </div>
+                    <!-- Info Sekolah -->
+                    <div class="col-md-7 text-center">
+                        <h3 class="fw-bold text-primary mb-0">RAPOR PESERTA DIDIK</h3>
+                        <h4 class="fw-bold mb-1">SD NEGRI 2 KAWA</h4>
+                        <p class="mb-0 text-muted">Jl. Pendidikan No. 1, Surabaya, Jawa Timur</p>
+                        <p class="mb-0 text-muted">NPSN: 20540001 · Telp: (031) 555-1234</p>
+                    </div>
+                    <!-- Semester -->
+                    <div class="col-md-3 text-center">
+                        <div class="bg-primary text-white rounded p-3">
+                            <div class="fw-bold">Semester Ganjil</div>
+                            <div>Tahun Ajaran</div>
+                            <div class="fw-bold">2025/2026</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== IDENTITAS SISWA ===== -->
+        <div class="card mb-4 border-0 shadow-sm">
+            <div class="card-header bg-primary text-white fw-bold">
+                👤 Identitas Peserta Didik
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <!-- Kolom kiri -->
+                    <div class="col-md-6">
+                        <table class="table table-borderless mb-0">
+                            <tr>
+                                <td width="40%" class="text-muted">Nama Lengkap</td>
+                                <td>: <strong>Ahmad Fadhilah</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">NIS</td>
+                                <td>: 2021001</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Tempat, Tgl Lahir</td>
+                                <td>: piru, 15 Maret 2015</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Jenis Kelamin</td>
+                                <td>: Laki-laki</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <!-- Kolom kanan -->
+                    <div class="col-md-6">
+                        <table class="table table-borderless mb-0">
+                            <tr>
+                                <td width="40%" class="text-muted">Kelas</td>
+                                <td>: <strong>5A</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Wali Kelas</td>
+                                <td>: Bu Sari Wulandari, S.Pd.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Nama Orang Tua</td>
+                                <td>: Bapak Hendra</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Alamat</td>
+                                <td>: Jl. Melati No. 5, Surabaya</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== TABEL NILAI ===== -->
+        <div class="card mb-4 border-0 shadow-sm">
+            <div class="card-header bg-primary text-white fw-bold">
+                📊 Hasil Belajar — Pengetahuan & Keterampilan
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-rapor table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th width="5%">No</th>
+                                <th>Mata Pelajaran</th>
+                                <th class="text-center" width="12%">Nilai</th>
+                                <th class="text-center" width="10%">Predikat</th>
+                                <th>Capaian Kompetensi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Pendidikan Agama & Budi Pekerti</td>
+                                <td class="text-center fw-bold nilai-a">92</td>
+                                <td class="text-center"><span class="badge bg-success">A</span></td>
+                                <td>Sangat baik dalam memahami nilai-nilai keagamaan.</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Pendidikan Pancasila</td>
+                                <td class="text-center fw-bold nilai-a">88</td>
+                                <td class="text-center"><span class="badge bg-success">A</span></td>
+                                <td>Memahami nilai-nilai Pancasila dengan baik.</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Bahasa Indonesia</td>
+                                <td class="text-center fw-bold nilai-a">90</td>
+                                <td class="text-center"><span class="badge bg-success">A</span></td>
+                                <td>Mampu membaca dan menulis dengan sangat baik.</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Matematika</td>
+                                <td class="text-center fw-bold nilai-b">85</td>
+                                <td class="text-center"><span class="badge bg-primary">B+</span></td>
+                                <td>Menguasai operasi hitung dan geometri dasar.</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Ilmu Pengetahuan Alam & Sosial</td>
+                                <td class="text-center fw-bold nilai-a">93</td>
+                                <td class="text-center"><span class="badge bg-success">A</span></td>
+                                <td>Sangat antusias dan mampu menganalisis fenomena alam.</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Seni Budaya</td>
+                                <td class="text-center fw-bold nilai-b">82</td>
+                                <td class="text-center"><span class="badge bg-primary">B</span></td>
+                                <td>Kreatif dalam membuat karya seni sederhana.</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>PJOK</td>
+                                <td class="text-center fw-bold nilai-a">95</td>
+                                <td class="text-center"><span class="badge bg-success">A</span></td>
+                                <td>Aktif dan berprestasi dalam kegiatan olahraga.</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>Bahasa Inggris</td>
+                                <td class="text-center fw-bold nilai-b">80</td>
+                                <td class="text-center"><span class="badge bg-primary">B</span></td>
+                                <td>Memahami kosakata dan percakapan sederhana.</td>
+                            </tr>
+                            <!-- Baris rata-rata -->
+                            <tr class="table-primary fw-bold">
+                                <td colspan="2" class="text-end">Nilai Rata-rata</td>
+                                <td class="text-center nilai-a">88.1</td>
+                                <td class="text-center"><span class="badge bg-success">A</span></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== KEHADIRAN & EKSKUL (GRID 2 KOLOM) ===== -->
+        <div class="row g-4 mb-4">
+            <!-- Kehadiran -->
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-header bg-info text-white fw-bold">
+                        📅 Rekap Kehadiran
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-bordered">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Keterangan</th>
+                                    <th class="text-center">Jumlah Hari</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>✅ Hadir</td>
+                                    <td class="text-center fw-bold text-success">98</td>
+                                </tr>
+                                <tr>
+                                    <td>🤒 Sakit</td>
+                                    <td class="text-center fw-bold text-warning">1</td>
+                                </tr>
+                                <tr>
+                                    <td>✉️ Izin</td>
+                                    <td class="text-center fw-bold text-info">1</td>
+                                </tr>
+                                <tr>
+                                    <td>❌ Tanpa Keterangan</td>
+                                    <td class="text-center fw-bold text-danger">0</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="text-center">
+                            <span class="badge bg-success fs-6">Kehadiran: 98%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ekstrakurikuler -->
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-header bg-warning text-dark fw-bold">
+                        🏆 Ekstrakurikuler & Prestasi
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-bordered">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Kegiatan</th>
+                                    <th class="text-center">Keterangan</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>⚽ Sepak Bola</td>
+                                    <td class="text-center"><span class="badge bg-success">Sangat Baik</span></td>
+                                </tr>
+                                <tr>
+                                    <td>🎨 Seni Lukis</td>
+                                    <td class="text-center"><span class="badge bg-primary">Baik</span></td>
+                                </tr>
+                                <tr>
+                                    <td>🥇 Juara 1 Olimpiade Mat.</td>
+                                    <td class="text-center"><span class="badge bg-warning text-dark">Tingkat Kecamatan</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CATATAN WALI KELAS ===== -->
+        <div class="card mb-4 border-0 shadow-sm">
+            <div class="card-header bg-secondary text-white fw-bold">
+                ✍️ Catatan Wali Kelas
+            </div>
+            <div class="card-body">
+                <p class="fst-italic text-muted">
+                    "Ahmad adalah siswa yang rajin, disiplin, dan bersemangat dalam belajar. 
+                    Ia aktif dalam diskusi kelas dan memiliki jiwa kepemimpinan yang baik. 
+                    Perlu terus ditingkatkan kemampuan Bahasa Inggris dan Matematika agar 
+                    dapat meraih prestasi yang lebih optimal di semester berikutnya."
+                </p>
+                <p class="mb-0 fw-bold">— Bu Sari Wulandari, S.Pd.</p>
+            </div>
+        </div>
+
+        <!-- ===== TANDA TANGAN ===== -->
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <p>Mengetahui,</p>
+                        <p class="text-muted">Orang Tua / Wali</p>
+                        <div style="height: 60px; border-bottom: 1px solid #ccc; margin: 0 20px;"></div>
+                        <p class="mt-2 fw-bold">( Bapak Hendra )</p>
+                    </div>
+                    <div class="col-md-4">
+                        <p>Surabaya, 20 Januari 2026</p>
+                        <p class="text-muted">Wali Kelas</p>
+                        <div style="height: 60px; border-bottom: 1px solid #ccc; margin: 0 20px;"></div>
+                        <p class="mt-2 fw-bold">( Sari Wulandari, S.Pd. )</p>
+                    </div>
+                    <div class="col-md-4">
+                        <p>Mengetahui,</p>
+                        <p class="text-muted">Kepala Sekolah</p>
+                        <div style="height: 60px; border-bottom: 1px solid #ccc; margin: 0 20px;"></div>
+                        <p class="mt-2 fw-bold">( Drs. Bambang Sutrisno, M.Pd. )</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div><!-- end container -->
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="no-print">
+        <div class="container text-center">
+            <p class="mb-1 fw-bold">🏫 SD Nusantara</p>
+            <p class="mb-0 small opacity-75">
+                Jl. Pendidikan No. 1, Surabaya · Telp: (031) 555-1234 · © 2026
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

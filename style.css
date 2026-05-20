@@ -1,0 +1,77 @@
+/* =============================
+   Rapor Sekolah Dasar - style.css
+   ============================= */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f4f8;
+}
+
+/* Navbar kustom */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+/* Jumbotron / Hero */
+.hero-section {
+    background: linear-gradient(135deg, #1565c0, #42a5f5);
+    color: white;
+    padding: 60px 0;
+    border-radius: 0 0 20px 20px;
+    margin-bottom: 30px;
+}
+
+/* Card siswa */
+.card-siswa {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+.card-siswa:hover {
+    transform: translateY(-5px);
+}
+
+/* Badge nilai */
+.badge-nilai {
+    font-size: 1rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+/* Tabel rapor */
+.table-rapor thead {
+    background-color: #1565c0;
+    color: white;
+}
+.table-rapor td, .table-rapor th {
+    vertical-align: middle;
+}
+
+/* Nilai warna */
+.nilai-a { color: #2e7d32; font-weight: bold; }
+.nilai-b { color: #1565c0; font-weight: bold; }
+.nilai-c { color: #f57f17; font-weight: bold; }
+.nilai-d { color: #c62828; font-weight: bold; }
+
+/* Footer */
+footer {
+    background-color: #1565c0;
+    color: white;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+/* Login card */
+.login-card {
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    border: none;
+}
+
+/* Print style (untuk cetak rapor) */
+@media print {
+    .no-print { display: none !important; }
+    body { background-color: white; }
+}
